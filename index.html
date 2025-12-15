@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SPACELIGHTS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- THREE.JS -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+</head>
+<div id="alienIntro">
+  <div class="scan-line"></div>
+
+  <div class="signal-text" id="signalText">
+    CONNECTING...
+  </div>
+</div>
+
+<body>
+
+<nav>
+  <div class="logo">SPACELIGHTS</div>
+  <ul>
+    <li>Home</li>
+    <li>Collection</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <canvas id="scene"></canvas>
+<div class="scroll-indicator">
+  <span></span>
+</div>
+
+  <div class="hero-content">
+    <h1>LIFESTYLE<br>FROM ANOTHER WORLD</h1>
+    <p>Alien inspired fashion brand</p>
+    <a href="#collection" class="btn">ENTER THE UNIVERSE</a>
+  </div>
+</header>
+<!-- CHECKOUT MODAL -->
+ 
+<div class="checkout-modal" id="checkoutModal">
+  <div class="checkout-box">
+    <span class="close-modal">&times;</span>
+
+    <div class="checkout-grid">
+      <img id="checkoutImg" src="" alt="Product">
+
+      <div class="checkout-info">
+        <h3 id="checkoutTitle"></h3>
+        <p class="price">142 DT</p>
+
+        <input type="text" placeholder="Your name">
+        <input type="tel" placeholder="Phone number">
+        <input type="text" placeholder="City">
+        <input type="text" placeholder="Address">
+
+<button class="confirm-btn" id="confirmOrder">CONFIRM ORDER</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="collection" class="collection-section">
+  <h2 class="section-title">COLLECTION</h2>
+
+  <div class="cards">
+
+    <!-- PRODUCT 1 -->
+    <div class="card product-card">
+      <img src="images/shirt1.png" alt="Alien Drop Tee" class="product-img">
+      <h3>Alien Drop Tee</h3>
+      <p>Limited edition</p>
+      <button class="buy-btn">BUY NOW</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="card product-card">
+      <img src="images/shirt2.png" alt="Alien Drop Tee" class="product-img">
+      <h3>Alien Drop Tee</h3>
+      <p>Limited edition</p>
+      <button class="buy-btn">BUY NOW</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="card product-card">
+      <img src="images/shirt3.png" alt="Alien Drop Tee" class="product-img">
+      <h3>Alien Drop Tee</h3>
+      <p>Limited edition</p>
+      <button class="buy-btn">BUY NOW</button>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <div class="contact-left">
+      <h2>CONTACT</h2>
+      <p>
+        Have a question or want to order a SPACELIGHTS piece?  
+        Send us a message and we’ll get back to you.
+      </p>
+
+      <div class="contact-info">
+        <span>📍 Tunisia</span>
+        <span>📩 spacelights@gmail.com</span>
+        <span>📸 @spacelights.tn</span>
+      </div>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your name" required />
+      <input type="email" placeholder="Your email" required />
+      <textarea placeholder="Your message" required></textarea>
+      <button type="submit">SEND MESSAGE</button>
+    </form>
+
+  </div>
+</section>
+
+
+<footer>
+  © 2025 SPACELIGHTS
+</footer>
+
+<!-- JS -->
+<script src="main.js"></script>
+
+</body>
+</html>
